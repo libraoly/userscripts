@@ -25,7 +25,7 @@ const scripts: ScriptConfig[] = [
     banner: {
       'name': 'Windy Premium Cleaner',
       'name:zh-CN': 'Windy Premium 清理器',
-      'version': '1.0.1',
+      'version': '1.0.2',
       'description': 'Remove Windy Premium watermark and grayscale filter.',
       'description:zh-CN': '移除 Windy Premium 水印和灰度滤镜。',
       'run-at': 'document-start',

@@ -1,10 +1,10 @@
 const css = String.raw
 GM_addStyle(css`
-  #map-container::after {
-    background-image: none !important;
+  .subscription-watermark {
+    display: none !important;
   }
 
-  .premium-calendar #map-container #leaflet-map {
+  #map-container:has(.subscription-watermark) #leaflet-map {
     filter: none !important;
   }
 `)
