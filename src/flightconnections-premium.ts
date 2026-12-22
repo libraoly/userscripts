@@ -71,7 +71,10 @@ const observer = new MutationObserver((mutations) => {
   }
 })
 
-observer.observe(document.body, { attributes: true, attributeFilter: ['class'] })
+observer.observe(document.body, {
+  attributes: true,
+  attributeFilter: ['class'],
+})
 
 const origSetInterval = window.setInterval
 window.setInterval = function (fn: TimerHandler, _delay?: number, ...args: any[]) {
