@@ -1,14 +1,14 @@
-# CLAUDE.md
+# AGENTS.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+This file provides guidance to AI coding agents when working with code in this repository.
 
 ## Project Overview
 
-This is a userscript collection for Tampermonkey/Greasemonkey. Each script is authored in TypeScript, bundled with `tsdown`, and distributed as `dist/*.user.js` files hosted on the `release` branch.
+This is a userscript collection for Tampermonkey/Greasemonkey. Each script is authored in TypeScript, bundled with `tsdown`, and distributed as `dist/*.user.js` GitHub Release assets.
 
 ## Package Manager
 
-Use `pnpm`. The lockfile is `pnpm-lock.yaml` and Node >=20.19.0 is required.
+Use `pnpm`. The lockfile is `pnpm-lock.yaml` and Node >=22.18.0 is required.
 
 ## Common Commands
 
@@ -24,7 +24,7 @@ Use `pnpm`. The lockfile is `pnpm-lock.yaml` and Node >=20.19.0 is required.
 1. Create a new TypeScript file at `src/<id>.ts`.
 2. Register the script in `tsdown.config.ts` by adding a new entry to the `scripts` array with the `id` and Tampermonkey metadata (banner fields such as `name`, `description`, `match`, `grant`, `run-at`).
 3. Run `pnpm run build` to generate `dist/<id>.user.js`.
-4. Commit and push to `main`. The GitHub Actions release workflow deploys `dist/` to the `release` branch automatically.
+4. Commit and push to `main`. The GitHub Actions release workflow builds and publishes `dist/*.user.js` as GitHub Release assets automatically.
 
 ## Build Architecture
 
